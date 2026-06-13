@@ -1,0 +1,5 @@
+test_type,name,base_email,password,expected_result
+positive,TestUser,testuser,Test1234,success
+positive,AutomationStudent,autostudent,Pass12345,success
+negative_invalid_email,InvalidUser,invalid-email,Test1234,fail
+negative_short_password,ShortUser,shortuser,123, fail
